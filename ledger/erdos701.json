@@ -113,6 +113,121 @@
     "EG2",
     "EG3"
    ]
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos701-2026-12",
+   "pod": "DEBRIEF-math-erdos701",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:42:06Z",
+   "provenance": {
+    "source": "public data of the Palomar registry, google-deepmind/formal-conjectures and the erdosproblems.com database"
+   },
+   "cycle": "external-2026-12-28",
+   "dated": "2026-12-28",
+   "kind": "replay",
+   "by": null,
+   "preregistered": {
+    "question": "What do other registries show about this claim today?",
+    "rule": "status read from each registry's public data, pinned by commit or entry id; no new checking",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "external": {
+      "palomar": {
+       "status": "registered",
+       "entries": [
+        {
+         "id": "PALOMAR-2026-12-22-000050",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000050",
+         "title": "Erdős 701. Uniform stars in hereditary families",
+         "repository": "dawncx0825/JSP000571-chvatal-palomar",
+         "commit": "26908e821b96d55ff30d5dc164a6493987482f45",
+         "published_at": "2026-12-22T09:11:44Z",
+         "authors": [
+          "Xiru An"
+         ],
+         "status": "registered",
+         "pinned_here": false,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        }
+       ],
+       "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+       "id": "PALOMAR-2026-12-22-000050",
+       "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000050",
+       "repository": "dawncx0825/JSP000571-chvatal-palomar",
+       "claimant": "Xiru An"
+      },
+      "formal_conjectures": {
+       "main_statement": "solved",
+       "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-17-000004",
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/701.lean",
+       "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+      },
+      "erdosproblems": {
+       "state": "falsifiable (Lean)",
+       "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+       "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+      }
+     }
+    }
+   },
+   "spoken": "What other registries showed on 2026-12-28. Palomar: Xiru An's formalisation registered 2026-12-22 (PALOMAR-2026-12-22-000050). DeepMind formal-conjectures: main statement marked solved, linking a formal proof. erdosproblems.com: status falsifiable (Lean). None of these is a named human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": []
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos701-2026-12",
+   "pod": "DEBRIEF-math-erdos701",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:42:06Z",
+   "provenance": {
+    "source": "Palomar registry entry PALOMAR-2026-12-22-000050 (public data); recorded from public data, not submitted to this repository"
+   },
+   "kind": "rerun",
+   "cycle": "palomar-2026-12-22-000050",
+   "dated": "2026-12-22",
+   "by": "Palomar registry",
+   "preregistered": {
+    "question": "Does the formalisation prove its stated theorem, checked apart from its author?",
+    "rule": "Palomar's published policy: Comparator separates statement from proof; the exported proof is replayed through independent kernels; a language model judges the statement",
+    "predictions": [],
+    "commit": null,
+    "before_data": false,
+    "results": [
+     "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000050"
+    ]
+   },
+   "outcome": {
+    "verdict": "confirmed",
+    "numbers": {
+     "palomar_id": "PALOMAR-2026-12-22-000050",
+     "repository": "dawncx0825/JSP000571-chvatal-palomar",
+     "commit": "26908e821b96d55ff30d5dc164a6493987482f45",
+     "kernels": [
+      "con-ron",
+      "nanoda"
+     ],
+     "trust_level": "high",
+     "statement_review": "codex:gpt-6.2-sol (outcome neutral)",
+     "human_review": false
+    }
+   },
+   "spoken": "The Palomar registry registered Xiru An's formalisation (dawncx0825/JSP000571-chvatal-palomar) after replaying its proof through independent kernels; a language model judged the statement. This repository is not pinned in this record; a maintainer decides whether to pin it. It is a machine check by a party other than the author, not a human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": []
   }
  ],
  "findings": [],

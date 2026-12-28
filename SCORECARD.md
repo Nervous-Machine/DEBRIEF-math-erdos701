@@ -18,6 +18,8 @@ Record quality: full ledger. Opened at tier zero: the claim and its artifacts ar
 | cycle | dated | by | kind | written first | verdict |
 |---|---|---|---|---|---|
 | 0 | 2026-09 to 2026-12-28 |  | replay | no | admitted |
+| external-2026-12-28 | 2026-12-28 | None | replay | no | admitted |
+| palomar-2026-12-22-000050 | 2026-12-22 | Palomar registry | rerun | no | confirmed |
 
 ## Gaps, in the order that would settle things fastest
 
